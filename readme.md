@@ -1,0 +1,1 @@
+Esse projeto nasceu da ideia de não perder mais boas ofertas. Ele monitora produtos no Mercado Livre automaticamente e me avisa no Telegram quando o preço vale a pena. Foi meu primeiro projeto prático unindo Python, automação e um problema do dia a dia.
